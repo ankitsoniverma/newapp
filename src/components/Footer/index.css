@@ -1,0 +1,21 @@
+.footer-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.footer-heading{
+    color: blue;
+    font-size: 19px;
+    font-weight: bold;
+}
+.ul-foooter{
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    justify-content: space-between;
+    width: 200px;
+}
+.para-foooter{
+    display: flex;
+    align-items: center;
+}

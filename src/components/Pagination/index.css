@@ -1,0 +1,7 @@
+.pagination-container{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.pagination-button{padding:6px 10px;border:1px solid #ccc;background:#fff;color:#333;border-radius:4px;cursor:pointer}
+.pagination-button:hover{background:#f2f2f2}
+.pagination-button.active{background:#0366d6;color:#fff;border-color:#0366d6}
+
+/* backward-compatible selector in case other code uses .pagination button.active */
+.pagination button.active{font-weight:700;border-color:#0366d6;background:#0366d6;color:#fff}

@@ -1,0 +1,18 @@
+.main-list{
+    height: 60px;
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.li-all-ref-headingss{
+   
+    width: 10%;
+    font-size: 18px;
+}
+.li-all-ref-headingss-link{
+  
+    font-size: 18px;
+    font-weight: bold;
+    width: 150px;
+}

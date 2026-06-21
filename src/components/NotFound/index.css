@@ -1,0 +1,26 @@
+.notfound-container{
+  min-height: 60vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:20px;
+}
+.notfound-title{
+  font-size:28px;
+  margin:0 0 8px 0;
+}
+.notfound-sub{
+  margin:0 0 16px 0;
+  color:#555;
+}
+.notfound-link{
+  display:inline-block;
+  padding:8px 14px;
+  background:#0366d6;
+  color:#fff;
+  border-radius:6px;
+  text-decoration:none;
+}
+.notfound-link:hover{opacity:0.9}

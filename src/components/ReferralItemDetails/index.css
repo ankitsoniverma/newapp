@@ -1,0 +1,37 @@
+.detail-main-section{
+    padding-left: 40px;
+    padding-right: 40px;
+    background-color: rgb(248, 249, 253);
+    height: 100vh;
+}
+.back-to-dashboard{
+    padding-left: 15px;
+    font-size: 20px;
+    color: blue;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+}
+.detailed-referral-heading{
+    padding-left: 15px;
+    font-weight: bold;
+    font-size: 35px;
+    margin-top: 60px;
+}
+.para-details{
+    padding-left: 15px;
+    color: grey;
+    font-size: 20px;
+    margin-top: 5px;
+}
+.cardItem{
+    padding-left: 15px;
+    background-color: white;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+    width: 600px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}

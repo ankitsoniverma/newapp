@@ -1,0 +1,36 @@
+.header-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding-left:20px ;
+    padding-right:20px ;
+}
+.header-heading{
+    color: blue ;
+    font-size: 25px;
+    font-weight: bold;
+}
+.tyr-for-free{
+    background: linear-gradient(90deg,#0366d6,#1e88ff);
+    color: #fff;
+    font-weight: 700;
+    padding: 8px 14px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(3,102,214,0.12);
+}
+.tyr-for-free:hover{transform:translateY(-1px);opacity:0.98}
+
+.logout{
+    background-color: transparent;
+    border: 1px solid #e11d48;
+    color: #e11d48;
+    padding: 8px 12px;
+    font-weight: 700;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-left: 12px;
+}
+.logout:hover{background: rgba(225,29,72,0.06)}

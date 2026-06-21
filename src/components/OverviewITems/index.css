@@ -1,0 +1,33 @@
+.label-text{
+    color: black;
+    font-size: 20px;
+    font-family: "Roboto";
+    font-weight: bold;
+}
+.overview-item{
+    
+    background-color: rgba(226, 213, 250, 0.25); /* White with 25% opacity */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  height: 150px;
+  width: 287px;
+  border-color: black;
+  border-width: 3px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 15px;
+  box-shadow: 0px 4px 10px rgba(0, 0);
+  border-radius: 8px;
+}
+.value-text{
+    font-size: 32px;
+    padding: 0px;
+    font-weight: bold;
+}
+.label-text{
+    color: rgb(125, 120, 120);
+    font-size: 19px
+
+}
